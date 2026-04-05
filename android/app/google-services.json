@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1043190097823",
+    "project_id": "cantina-4e9a2",
+    "storage_bucket": "cantina-4e9a2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043190097823:android:27c5fa2c7bc41c2cf4bfaa",
+        "android_client_info": {
+          "package_name": "com.example.canteen_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEWAJ4YagGalDv_Yut2yA5ocd6RzfgMwI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
